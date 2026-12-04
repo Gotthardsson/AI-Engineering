@@ -1,0 +1,1 @@
+Bug: The login form on the homepage does not submit. Clicking "Log in" does nothing, and the browser console shows "TypeError: Cannot read properties of undefined". Expected: submitting the form should authenticate the user and show the dashboard.
